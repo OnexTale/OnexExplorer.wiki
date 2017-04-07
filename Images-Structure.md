@@ -1,4 +1,5 @@
 Main raw image format (NSip, NStp, NStpe, NStpu)
+
 | Offset |      Size      |  Type  |          Description         |
 |:------:|:--------------:|:------:|:----------------------------:|
 | 0x00   | 0x02           | short  | width                        |
