@@ -38,10 +38,10 @@ Sprite raw image format
 | Offset    |   Size   |  Type  |            Description           |
 |:---------:|:--------:|:------:|:--------------------------------:|
 | 0x00      | 0x01     | byte   | spriteAmount (sA)                |
-| 0x01      | sA\*0x0C | -      | sprites headers                  |
+| 0x01      | sA\*0x0C | sHeader| sprites headers                  |
 | sA\*0x0C+1| -        | -      | sprites pixels (0x00 - GBAR4444) |
 
-Sprite header
+sHeader (Sprite Header)
 
 | Offset | Size |      Description     |
 |:------:|:----:|:--------------------:|
