@@ -9,7 +9,8 @@ struct File
 {
 	Header h;
 	Vertex[h.vCount] vertices;
-	
+	UVCoord[h.vCount] uvMap;
+	VNormal[h.vCount] vNormals;
 }
 
 struct Header
@@ -43,5 +44,28 @@ struct Vertex
 	float x;
 	float y;
 	float z;
-}
+};
+
+struct UVCoord
+{
+	short u;	//* uvMapScale
+	short v;	//1.0 - v * uvMapScale, need to inverse
+};
+
+struct VNormal
+{
+	char x;		//packed float into byte, divide by 0x7F to "unpack"
+	char y;
+	char z;
+};
+
+struct Face
+{
+	
+};
+
+struct Mesh
+{
+	
+};
 ```
