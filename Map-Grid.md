@@ -10,3 +10,15 @@
 - ![](https://placehold.it/15/966496/000000?text=+) `0x10 - 0001 0000`
 - ![](https://placehold.it/15/00c832/000000?text=+) `0x11 - 0001 0001`
 - ![](https://placehold.it/15/c83200/000000?text=+) `0x12 - 0001 0011`
+
+**Bit flags**
+
+0x01 - disableWalking (you can't walk through/on this cell)
+
+0x02 - disableAttackCrossing (you can't attack through(/in?) this cell)
+
+0x04 - ? smth with raids
+
+0x08 - disableMobAggro (you can't be seen through/in this cell)
+
+0x016 - disablePvp (you can't do pvp on this cell, if pvp is enabled on map)
