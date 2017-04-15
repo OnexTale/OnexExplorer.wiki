@@ -18,6 +18,7 @@ Not sure if the order is right on 0x01, will check (and change if needed) later
 |   NStpu  |       0x02       |
 |   NSpp   |       0x00       |
 |   NSmp   |       0x00       |
+|   NS4Bb  | 0x02 interlaced  |
 
 ***
 
