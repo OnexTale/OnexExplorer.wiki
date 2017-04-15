@@ -13,6 +13,8 @@ struct File
 	VNormal[h.vCount] vNormals;
 	short gCount;
 	Group[gCount] groups;
+	//cameras
+	//textures
 }
 
 struct Header
