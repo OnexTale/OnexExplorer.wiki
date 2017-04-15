@@ -4,10 +4,7 @@ NStg, NStgeData
 
 Coordinates may not be in right order (f.e. maybe its YZX instead of XZY)
 
-struct Header
-{
-
-}
+```CPP
 struct File
 {
 	Header h;
@@ -47,3 +44,4 @@ struct Vertex
 	float y;
 	float z;
 }
+```
