@@ -29,3 +29,9 @@ Coordinates may not be in right order (f.e. maybe its YZX instead of XZY)
 ||
 | 0x34      | 0x02     | short | verticesCount - vC |
 ||
+| 0x36      | 0x0C*vC - vSize | vertex  | array of vertices |
+| ...+vSize | 0x04*vC - uvSize| uvMap   | array of UV Map coordinates |
+| ...+uvSize| 0x03*vC - vnSize| vNormal | array of vertices normals |
+||
+| ...+vnSize| 0x02     | short | meshesCount - mC |
+| ...+0x02  | mC*(iC/3)*6     | 
