@@ -1,4 +1,3 @@
-[WIP]
 - ![](https://placehold.it/15/ffffff/000000?text=+) `0x00 - 0000 0000`
 - ![](https://placehold.it/15/646464/000000?text=+) `0x01 - 0000 0001`
 - ![](https://placehold.it/15/649664/000000?text=+) `0x02 - 0000 0010`
@@ -10,6 +9,8 @@
 - ![](https://placehold.it/15/966496/000000?text=+) `0x10 - 0001 0000`
 - ![](https://placehold.it/15/00c832/000000?text=+) `0x11 - 0001 0001`
 - ![](https://placehold.it/15/c83200/000000?text=+) `0x12 - 0001 0010`
+- ![](https://placehold.it/15/fae60a/000000?text=+) `0x13 - 0001 0011`
+- ![](https://placehold.it/15/9600ff/000000?text=+) `0x?? - ???? ????` - If you see it, please report us so we can add new case!
 
 **Bit flags**
 
@@ -21,4 +22,4 @@
 
 0x08 - disableMobAggro (you can't be seen through/in this cell)
 
-0x016 - disablePvp (you can't do pvp on this cell, if pvp is enabled on map)
+0x10 - disablePvp (you can't do pvp on this cell, if pvp is enabled on the map)
