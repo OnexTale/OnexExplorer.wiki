@@ -2,7 +2,7 @@
 
 NStg, NStgeData
 
-Coordinates may not be in right order (f.e. maybe its YZX instead of XZY)
+Coordinates may not be in right order (maybe its YZX instead of XZY etc.)
 
 ```CPP
 struct File
@@ -11,6 +11,8 @@ struct File
 	Vertex[h.vCount] vertices;
 	UVCoord[h.vCount] uvMap;
 	VNormal[h.vCount] vNormals;
+	short gCount;
+	Group[gCount] groups;
 }
 
 struct Header
@@ -61,11 +63,14 @@ struct VNormal
 
 struct Face
 {
-	
+	short v;
+	short vt;
+	short vn;
 };
 
-struct Mesh
+struct Group
 {
-	
+	short iCount;	//indices count
+	Face[iCount/3] faces;
 };
 ```
