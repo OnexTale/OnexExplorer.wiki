@@ -9,7 +9,7 @@
 - ![](https://placehold.it/15/969664/000000?text=+) `0x0d - 0000 1101`
 - ![](https://placehold.it/15/966496/000000?text=+) `0x10 - 0001 0000`
 - ![](https://placehold.it/15/00c832/000000?text=+) `0x11 - 0001 0001`
-- ![](https://placehold.it/15/c83200/000000?text=+) `0x12 - 0001 0011`
+- ![](https://placehold.it/15/c83200/000000?text=+) `0x12 - 0001 0010`
 
 **Bit flags**
 
