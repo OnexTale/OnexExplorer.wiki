@@ -22,12 +22,10 @@
 
 **Bit flags**
 
-0x01 - disableWalking (you can't walk through/on this cell)
-
-0x02 - disableAttackCrossing (you can't attack through(/in?) this cell)
-
-0x04 - ? smth with raids
-
-0x08 - disableMobAggro (you can't be seen through/in this cell)
-
-0x10 - disablePvp (you can't do pvp on this cell, if pvp is enabled on the map)
+| Value| Description                                                              |
+|:----:|:-------------------------------------------------------------------------|
+| 0x01 | disableWalking (you can't walk through/on this cell)                     |
+| 0x02 | disableAttackCrossing (you can't attack through(/in?) this cell)         |
+| 0x04 | ?, something with raids                                                  |
+| 0x08 | disableMobAggro (you can't be seen through/in this cell)                 |
+| 0x10 | disablePvp (you can't do pvp on this cell, if pvp is enabled on the map) |
