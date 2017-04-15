@@ -1,3 +1,11 @@
+| Offset | Size |      Description     |
+|:------:|:----:|:--------------------:|
+|  0x00  | 0x02 |         width        |
+|  0x02  | 0x02 |        height        |
+|  0x04  | w*h  | array of value-bytes |
+
+**Byte Values** *(+their color in OnexExplorer)*
+
 - ![](https://placehold.it/15/ffffff/000000?text=+) `0x00 - 0000 0000`
 - ![](https://placehold.it/15/646464/000000?text=+) `0x01 - 0000 0001`
 - ![](https://placehold.it/15/649664/000000?text=+) `0x02 - 0000 0010`
