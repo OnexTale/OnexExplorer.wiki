@@ -3,6 +3,7 @@ Pixels formats
 | pixelFormat |   Name   | Pixel size |              Description              |
 |:-----------:|:--------:|:----------:|:-------------------------------------:|
 |     0x00    | GBAR4444 |   2 bytes  |         4 bits for each value         |
+|   0x00 (2)  | BARG4444 |   2 bytes  |         4 bits for each value         |
 |     0x01    | ARGB1555 |   2 bytes  | 1 bit of alpha, 5 bits for each color |
 |     0x02    | BGRA8888 |   4 bytes  |         8 bits for each value         |
 
@@ -13,6 +14,7 @@ Not sure if the order is right on 0x01, will check (and change if needed) later
 | NOS file | Existing formats |
 |:--------:|:----------------:|
 |   NSip   |       0x00       |
+| NSip2006 |       0x00 (2)   |
 |   NStp   | 0x01, 0x02, 0x03 |
 |   NStpe  | 0x01, 0x02, 0x03 |
 |   NStpu  |       0x02       |
